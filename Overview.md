@@ -4,6 +4,7 @@ Homekeeper is an small ML project that running on Raspberry Pi and Arduino
 1. Detect illuminance, sound, temperature, humidity using sensors
 2. Detect abnormal behavior or state
 ## Hardware configuration
+[hardware_configuration](https://github.com/LoveTube/homekeeper/blob/master/doc/hardware%20_configuration)
 ## Software configuration
 * OS: linux
 * main application (network, spistack....) : C++
@@ -12,7 +13,7 @@ Homekeeper is an small ML project that running on Raspberry Pi and Arduino
 * Network library : boost.asio and ... (TBD)
 * Database : TBD (sqlite)
 * logging : TBD (jornald)
-
+* wifi : TBD
 
 
 
