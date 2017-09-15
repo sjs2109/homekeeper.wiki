@@ -5,6 +5,14 @@ Homekeeper is an small ML project that running on Raspberry Pi and Arduino
 2. Detect abnormal behavior or state
 ## Hardware configuration
 ## Software configuration
+OS: linux
+main application (network, spistack....) : C++
+ML library : caffe2(maybe changed to tensorflow)
+Test suite : boost.test
+Network library : boost.asio and ... (TBD)
+Database : TBD (sqlite)
+logging : TBD (jornald)
+
 
 
 
