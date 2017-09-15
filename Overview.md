@@ -14,7 +14,7 @@ Homekeeper is an small ML project that running on Raspberry Pi and Arduino
 * Database : TBD (sqlite)
 * logging : TBD (jornald)
 * wifi : TBD
-
+* iOS : swift or webapp
 
 
 
