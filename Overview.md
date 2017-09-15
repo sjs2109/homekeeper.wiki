@@ -11,7 +11,7 @@ Homekeeper is an small ML project that running on Raspberry Pi and Arduino
 * ML library : caffe2(maybe changed to tensorflow)
 * Test suite : boost.test
 * Network library : boost.asio and ... (TBD)
-* Database : TBD (sqlite)
+* Database : Berkeley DB
 * logging : TBD (jornald)
 * wifi : TBD
 * iOS : swift or webapp
